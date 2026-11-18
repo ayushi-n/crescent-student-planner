@@ -7,6 +7,7 @@ the OpenAI-compatible /chat/completions API (including tool calling).
 Configure in backend/.env:
 
   Cloud (auto-detected from the key prefix):
+      LLM_API_KEY=AIza...      -> Google Gemini (free tier, gemini-3.5-flash-lite)
       LLM_API_KEY=gsk_...      -> Groq     (free tier, llama-3.3-70b-versatile)
       LLM_API_KEY=sk-...       -> OpenAI   (gpt-4o-mini)
       LLM_API_KEY=xai-...      -> xAI      (grok-3-mini)
@@ -35,6 +36,7 @@ from . import env  # noqa: F401  (loads backend/.env)
 log = logging.getLogger("llm")
 
 _PROVIDERS = {
+    "AIza": ("Google Gemini", "https://generativelanguage.googleapis.com/v1beta/openai", "gemini-3.5-flash-lite"),
     "gsk_": ("Groq", "https://api.groq.com/openai/v1", "llama-3.3-70b-versatile"),
     "xai-": ("xAI", "https://api.x.ai/v1", "grok-3-mini"),
     "sk-or-": ("OpenRouter", "https://openrouter.ai/api/v1", "openai/gpt-4o-mini"),
@@ -50,7 +52,7 @@ _tools_unsupported: set[str] = set()
 
 
 def _config() -> Optional[dict]:
-    key = (os.environ.get("LLM_API_KEY") or os.environ.get("GROQ_API_KEY") or os.environ.get("OPENAI_API_KEY")
+    key = (os.environ.get("LLM_API_KEY") or os.environ.get("GEMINI_API_KEY") or os.environ.get("GROQ_API_KEY") or os.environ.get("OPENAI_API_KEY")
            or os.environ.get("XAI_API_KEY") or "").strip()
     if key.startswith("your-") or key == "changeme":
         key = ""
