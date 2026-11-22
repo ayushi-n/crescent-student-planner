@@ -172,3 +172,7 @@ To rename the app, edit one file: `frontend/lib/brand.ts`.
 ## Author
 
 Ayushi N
+
+## License
+
+[MIT](LICENSE) © Ayushi N
