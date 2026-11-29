@@ -1,7 +1,7 @@
 # API
 fastapi==0.115.0
 uvicorn==0.31.0
-pydantic==2.9.2
+pydantic==2.14.4
 requests==2.32.3
 
 # PostgreSQL driver (used only when DATABASE_URL is set, e.g. on Vercel + Neon)
