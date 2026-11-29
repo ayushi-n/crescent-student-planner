@@ -293,7 +293,7 @@ function OppsTab({ studentId, items, onChange }: { studentId: string; items: Opp
           <input className="input" type="date" value={form.deadline} onChange={(e) => setForm({ ...form, deadline: e.target.value })} aria-label="Application deadline" />
           <Button type="submit" variant="night"><Plus size={16} /> Add</Button>
         </form>
-        <p className="mt-2 px-1 text-xs text-mist-600">Openings you've heard about. Deadlines show up on your dashboard.</p>
+        <p className="mt-2 px-1 text-xs text-mist-600">Openings you’ve heard about. Deadlines show up on your dashboard.</p>
       </Card>
       {items.length === 0 ? <Card><EmptyState doodle="bulb" title="Nothing tracked" description="Add drives from your placement cell or LinkedIn so you don't miss deadlines." /></Card> : (
         <div className="grid gap-3 md:grid-cols-2">

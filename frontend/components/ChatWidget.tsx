@@ -207,7 +207,7 @@ export default function ChatWidget() {
             <div ref={scrollRef} className="relative flex-1 space-y-3 overflow-y-auto bg-paper/60 px-4 py-4">
               {loaded && messages.length === 0 && (
                 <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} className="rounded-3xl bg-white p-4 text-sm text-dusk-700 shadow-paper ring-1 ring-mist-100">
-                  <p className="font-display text-base font-semibold text-night-700">Hi! I'm your study assistant 👋</p>
+                  <p className="font-display text-base font-semibold text-night-700">Hi! I’m your study assistant 👋</p>
                   <p className="mt-1.5 leading-relaxed">
                     I can see your plan and deadlines, add assignments, exams and tasks for you, and tick things off when you finish them. Just type normally.
                   </p>

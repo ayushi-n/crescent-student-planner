@@ -133,7 +133,7 @@ export default function DashboardPage() {
             <CalendarClock className="mt-0.5 shrink-0 text-dusk-500" size={20} />
             <div className="min-w-0 flex-1">
               <p className="font-semibold text-night-700">You missed {data.notices.missed.items.length} session{data.notices.missed.items.length > 1 ? "s" : ""} recently — no stress.</p>
-              <p className="mt-0.5 text-sm text-dusk-700">The unfinished work ({Array.from(new Set(data.notices.missed.items.map((m) => m.title))).slice(0, 3).join(", ")}) has already been moved into this week's plan.</p>
+              <p className="mt-0.5 text-sm text-dusk-700">The unfinished work ({Array.from(new Set(data.notices.missed.items.map((m) => m.title))).slice(0, 3).join(", ")}) has already been moved into this week’s plan.</p>
             </div>
             <button aria-label="Dismiss" onClick={async () => { await dismissNotice(studentId, "missed"); setData((d) => (d ? { ...d, notices: {} } : d)); }} className="rounded-lg p-1 text-mist-500 hover:bg-white hover:text-night-700"><X size={16} /></button>
           </motion.div>
@@ -146,7 +146,7 @@ export default function DashboardPage() {
               <div className="flex items-start gap-3 rounded-3xl bg-ember-50 p-4 ring-1 ring-ember-100">
                 <AlertTriangle className="mt-0.5 shrink-0 text-ember-500" size={20} />
                 <div>
-                  <p className="font-semibold text-ember-600">{data.overdue.length} overdue — catch-up time is in today's plan</p>
+                  <p className="font-semibold text-ember-600">{data.overdue.length} overdue — catch-up time is in today’s plan</p>
                   <p className="mt-0.5 text-sm text-ember-600/80">{data.overdue.map((o) => o.title).join(", ")}</p>
                 </div>
               </div>
@@ -155,7 +155,7 @@ export default function DashboardPage() {
               <div className="flex items-start gap-3 rounded-3xl bg-sand-100 p-4 ring-1 ring-sand-200">
                 <Clock3 className="mt-0.5 shrink-0 text-sand-700" size={20} />
                 <div>
-                  <p className="font-semibold text-sand-900">{data.at_risk.length} item{data.at_risk.length > 1 ? "s" : ""} won't fully fit before the deadline</p>
+                  <p className="font-semibold text-sand-900">{data.at_risk.length} item{data.at_risk.length > 1 ? "s" : ""} won’t fully fit before the deadline</p>
                   <p className="mt-0.5 text-sm text-sand-800">
                     {data.at_risk.slice(0, 2).map((a) => `${a.title} (${a.remaining_hours}h short)`).join(", ")}.{" "}
                     <Link href="/settings" className="font-semibold underline underline-offset-2">Add study time</Link>

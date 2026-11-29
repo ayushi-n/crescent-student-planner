@@ -43,7 +43,7 @@ export default function BusyTimes({ studentId, items, onChange }: { studentId: s
     <div className="space-y-3">
       <div className="flex flex-wrap gap-2">
         <Button size="sm" variant="secondary" disabled={busy} onClick={() => add({ date: todayKey(), start: nowHHMM < "17:00" ? "17:00" : nowHHMM, end: "23:59", label: "Busy tonight" })}>
-          <MoonIcon size={14} /> I'm busy tonight
+          <MoonIcon size={14} /> I’m busy tonight
         </Button>
         <Button size="sm" variant="secondary" disabled={busy} onClick={() => add({ date: tomorrowKey(), start: "06:00", end: "23:59", label: "Day off" })}>
           <Sun size={14} /> Day off tomorrow

@@ -73,7 +73,7 @@ export default function AppShell({ children }: { children: ReactNode }) {
     return (
       <div className="grid min-h-screen place-items-center p-6">
         <div className="paper-card max-w-md p-8 text-center">
-          <p className="font-display text-xl font-semibold text-night-700">Can't load your planner</p>
+          <p className="font-display text-xl font-semibold text-night-700">Can’t load your planner</p>
           <p className="mt-2 text-sm text-mist-600">{error}</p>
           <Button className="mt-6" onClick={() => studentId && load(studentId)}>Try again</Button>
         </div>
