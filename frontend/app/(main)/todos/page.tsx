@@ -118,7 +118,7 @@ export default function TodosPage() {
           <DoodleField count={8} seed={12} tone="dark" names={["check", "pencil", "star", "coffee", "sparkle"]} />
           <div className="relative flex flex-wrap items-end justify-between gap-4">
             <div>
-              <h2 className="font-display text-3xl font-semibold text-white">What's on your mind?</h2>
+              <h2 className="font-display text-3xl font-semibold text-white">What’s on your mind?</h2>
               <p className="mt-1 text-sm text-mist-300">Write it like a note — “submit lab record by friday”, “call home tomorrow”.</p>
             </div>
             <div className="text-right">

@@ -212,7 +212,7 @@ export default function ApplicationsTable({ studentId, items, onChange }: { stud
             {(["selected", "in_progress", "pending", "rejected"] as RoundStatus[]).map((s) => (
               <span key={s} className={cn("inline-flex items-center gap-1 rounded-full px-2 py-0.5", STATUS_META[s].cls)}>{STATUS_META[s].icon} {STATUS_META[s].label}</span>
             ))}
-            <span className="text-mist-500">N/A = company doesn't hold this round</span>
+            <span className="text-mist-500">N/A = company doesn’t hold this round</span>
             <span className="flex items-center gap-1 text-mist-500"><Minus size={12} /> = not reached</span>
             <span className="ml-auto text-mist-500">Click any cell to update it</span>
           </div>

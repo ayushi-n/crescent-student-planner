@@ -42,7 +42,7 @@ export default function Landing() {
           <div className="hidden items-center gap-8 text-sm font-semibold text-mist-200 md:flex">
             <a href="#features" className="transition hover:text-white">Features</a>
             <a href="#how" className="transition hover:text-white">How it works</a>
-            <a href="#free" className="transition hover:text-white">It's free</a>
+            <a href="#free" className="transition hover:text-white">It’s free</a>
           </div>
           <div className="hidden items-center gap-2 md:flex">
             {hasSession ? (
@@ -128,7 +128,7 @@ export default function Landing() {
             <CalendarClock className="relative text-sand-300" />
             <h3 className="relative mt-5 font-display text-3xl font-semibold">A plan that re-plans itself</h3>
             <p className="relative mt-3 max-w-md text-mist-200">
-              Add an assignment and it's already in this week's sessions. It works around your class timetable, moves sessions when you're busy, and catches up missed work first.
+              Add an assignment and it’s already in this week’s sessions. It works around your class timetable, moves sessions when you’re busy, and catches up missed work first.
             </p>
             <div className="relative mt-8 grid grid-cols-7 items-end gap-2 sm:gap-3" style={{ height: 150 }}>
               {[2.5, 3, 1.5, 3.5, 2, 4, 1].map((h, i) => (
@@ -156,7 +156,7 @@ export default function Landing() {
               <h3 className="font-display text-2xl font-semibold text-night-700">Watch the moon fill</h3>
               <Moon value={0.7} size={70} glow={false} />
             </div>
-            <p className="mt-3 text-dusk-700">Every session you tick off waxes tonight's moon, earns XP and keeps your streak alive.</p>
+            <p className="mt-3 text-dusk-700">Every session you tick off waxes tonight’s moon, earns XP and keeps your streak alive.</p>
           </motion.div>
 
           <motion.div {...reveal} className="marble-sand relative overflow-hidden rounded-4xl p-7 md:col-span-2">
@@ -168,7 +168,7 @@ export default function Landing() {
           <motion.div {...reveal} className="paper-card-solid p-7 md:col-span-3">
             <MessagesSquare className="text-dusk-500" />
             <h3 className="mt-4 font-display text-2xl font-semibold text-night-700">An assistant that does things</h3>
-            <p className="mt-2 text-dusk-700">“ML exam on 24th oct”, “I'm busy tonight”, “I cleared the Acme coding test” — it updates your data and re-plans. Connect a cloud or local AI model and it understands anything you type.</p>
+            <p className="mt-2 text-dusk-700">“ML exam on 24th oct”, “I’m busy tonight”, “I cleared the Acme coding test” — it updates your data and re-plans. Connect a cloud or local AI model and it understands anything you type.</p>
           </motion.div>
 
           <motion.div {...reveal} className="paper-card-solid p-7 md:col-span-3">
@@ -182,8 +182,8 @@ export default function Landing() {
       <section id="how" className="relative bg-white/60 py-24">
         <div className="mx-auto grid max-w-7xl items-center gap-16 px-5 md:px-8 lg:grid-cols-2">
           <motion.div {...reveal}>
-            <h2 className="font-display text-4xl font-semibold tracking-tight text-night-700 md:text-5xl">Say it. It's planned.</h2>
-            <p className="mt-4 max-w-lg text-lg text-dusk-700">No forms required. Type the way you'd text a friend, and the planner works out the rest.</p>
+            <h2 className="font-display text-4xl font-semibold tracking-tight text-night-700 md:text-5xl">Say it. It’s planned.</h2>
+            <p className="mt-4 max-w-lg text-lg text-dusk-700">No forms required. Type the way you’d text a friend, and the planner works out the rest.</p>
             <ol className="mt-10 space-y-7">
               {[
                 ["Tell it what's on your plate", "Assignments, exams, projects, placement prep, life admin — typed in plain English or added in a click."],

@@ -1,5 +1,7 @@
 # Crescent · Student Planner
 
+[![CI](https://github.com/ayushi-n/crescent-student-planner/actions/workflows/ci.yml/badge.svg)](https://github.com/ayushi-n/crescent-student-planner/actions/workflows/ci.yml)
+
 A free student planner. It builds your study plan around your classes and deadlines,
 updates it whenever something changes, tracks every placement round, and comes with an
 assistant that can make changes for you. That assistant can use a cloud AI or one
